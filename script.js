@@ -367,3 +367,23 @@ function updateMailto() {
 nameInput.addEventListener('input', updateMailto);
 emailInput.addEventListener('input', updateMailto);
 messageInput.addEventListener('input', updateMailto);
+
+// Collapsible extra points for Projects
+window.toggleExtraPoints = function (event) {
+    if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+    }
+    const extraPoints = document.getElementById('extra-points');
+    const btn = document.getElementById('toggle-points-btn');
+    if (extraPoints && btn) {
+        const isHidden = extraPoints.classList.contains('hidden');
+        if (isHidden) {
+            extraPoints.classList.remove('hidden');
+            btn.textContent = 'Read Less';
+        } else {
+            extraPoints.classList.add('hidden');
+            btn.textContent = 'Read More';
+        }
+    }
+};

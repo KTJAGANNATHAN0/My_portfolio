@@ -276,6 +276,111 @@
                         <div
                             class="absolute -left-[32px] md:-left-[44px] top-6 w-5 h-5 md:w-6 md:h-6 bg-accent border-[3px] border-black z-10 transition-transform hover:scale-125">
                         </div>
+                        <a href="https://github.com/KTJAGANNATHAN0/Obsidian-AI-research-assistant" target="_blank"
+                            rel="noopener noreferrer"
+                            class="block bg-accent border-[3px] border-black p-5 md:p-6 neo-brutal hover:bg-black hover:text-white transition-colors group cursor-pointer relative overflow-hidden">
+                            <div
+                                class="absolute top-0 right-0 p-2 bg-black border-b-[3px] border-l-[3px] border-black text-white opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                                <span class="material-symbols-outlined text-sm font-bold">arrow_outward</span>
+                            </div>
+                            <div class="flex flex-col gap-2 mb-4 relative z-10">
+                                <div class="flex justify-between items-start">
+                                    <span
+                                        class="text-[10px] font-display font-extrabold bg-black text-white px-2 py-0.5 uppercase tracking-tighter group-hover:bg-white group-hover:text-black transition-colors">
+                                        Local AI & RAG
+                                    </span>
+                                    <div
+                                        class="flex items-center justify-center bg-white border-2 border-black w-8 h-8 rounded-full shadow-[2px_2px_0_0_#000] group-hover:bg-accent group-hover:text-black transition-colors">
+                                        <span class="material-symbols-outlined text-sm font-bold">arrow_outward</span>
+                                    </div>
+                                </div>
+                                <h3
+                                    class="text-2xl font-display font-extrabold uppercase leading-none tracking-tight group-hover:[text-shadow:none] [text-shadow:_1px_1px_0_#FFF]">
+                                    AI Knowledge Operating System</h3>
+                            </div>
+                            <div class="font-display text-[11px] font-bold uppercase mb-4 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-lg">database</span>
+                                <span class="bg-white/50 px-1 border-b-2 border-black">LOCAL AI / RAG PLATFORM</span>
+                            </div>
+                            <div class="space-y-3 mb-4">
+                                <div class="flex items-start gap-3">
+                                    <span
+                                        class="font-display font-bold text-white bg-black px-1.5 py-0.5 text-xs shadow-[2px_2px_0_0_#fff]">01</span>
+                                    <p class="text-sm font-bold leading-tight">Built a 100% local AI-powered knowledge workspace using Ollama, Qdrant, and Obsidian.</p>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <span
+                                        class="font-display font-bold text-white bg-black px-1.5 py-0.5 text-xs shadow-[2px_2px_0_0_#fff]">02</span>
+                                    <p class="text-sm font-bold leading-tight">Developed a Retrieval-Augmented Generation (RAG) pipeline for intelligent PDF understanding and grounded question answering.</p>
+                                </div>
+                                
+                                <!-- Collapsible extra points -->
+                                <div id="extra-points" class="hidden space-y-3 pt-3 border-t-2 border-dashed border-black/20">
+                                    <div class="flex items-start gap-3">
+                                        <span
+                                            class="font-display font-bold text-white bg-black px-1.5 py-0.5 text-xs shadow-[2px_2px_0_0_#fff]">03</span>
+                                        <p class="text-sm font-bold leading-tight">Integrated Obsidian as the primary interface, enabling AI conversations directly inside Markdown notes.</p>
+                                    </div>
+                                    <div class="flex items-start gap-3">
+                                        <span
+                                            class="font-display font-bold text-white bg-black px-1.5 py-0.5 text-xs shadow-[2px_2px_0_0_#fff]">04</span>
+                                        <p class="text-sm font-bold leading-tight">Implemented an automatic vault watcher that detects new questions and writes AI responses back into the same note.</p>
+                                    </div>
+                                    <div class="flex items-start gap-3">
+                                        <span
+                                            class="font-display font-bold text-white bg-black px-1.5 py-0.5 text-xs shadow-[2px_2px_0_0_#fff]">05</span>
+                                        <p class="text-sm font-bold leading-tight">Generated Mermaid diagrams automatically from AI responses, providing visual explanations alongside text.</p>
+                                    </div>
+                                    <div class="flex items-start gap-3">
+                                        <span
+                                            class="font-display font-bold text-white bg-black px-1.5 py-0.5 text-xs shadow-[2px_2px_0_0_#fff]">06</span>
+                                        <p class="text-sm font-bold leading-tight">Embedded document chunks using mxbai-embed-large and stored semantic vectors in Qdrant for fast retrieval.</p>
+                                    </div>
+                                    <div class="flex items-start gap-3">
+                                        <span
+                                            class="font-display font-bold text-white bg-black px-1.5 py-0.5 text-xs shadow-[2px_2px_0_0_#fff]">07</span>
+                                        <p class="text-sm font-bold leading-tight">Used gpt-oss:20b via Ollama for fully offline answer generation with page-level citations.</p>
+                                    </div>
+                                    <div class="flex items-start gap-3">
+                                        <span
+                                            class="font-display font-bold text-white bg-black px-1.5 py-0.5 text-xs shadow-[2px_2px_0_0_#fff]">08</span>
+                                        <p class="text-sm font-bold leading-tight">Leveraged native Obsidian features including backlinks, tags, graph view, and searchable Markdown knowledge management.</p>
+                                    </div>
+                                    <div class="flex items-start gap-3">
+                                        <span
+                                            class="font-display font-bold text-white bg-black px-1.5 py-0.5 text-xs shadow-[2px_2px_0_0_#fff]">09</span>
+                                        <p class="text-sm font-bold leading-tight">Designed the architecture to support scalable multi-document retrieval and future cross-document AI memory.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Toggle Button -->
+                            <div class="mb-6 flex">
+                                <button onclick="toggleExtraPoints(event)" id="toggle-points-btn" class="px-3 py-1.5 bg-black text-accent border-2 border-black text-xs font-black uppercase tracking-wider shadow-[2px_2px_0_0_#000] hover:bg-accent hover:text-black transition-colors relative z-20">
+                                    Read More
+                                </button>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="text-[10px] bg-black text-accent border-2 border-white px-2 py-0.5 uppercase font-extrabold">Ollama</span>
+                                <span class="text-[10px] bg-black text-white border-2 border-white px-2 py-0.5 uppercase font-extrabold">gpt-oss:20b</span>
+                                <span class="text-[10px] bg-black text-white border-2 border-white px-2 py-0.5 uppercase font-extrabold">mxbai-embed-large</span>
+                                <span class="text-[10px] bg-black text-white border-2 border-white px-2 py-0.5 uppercase font-extrabold">Qdrant</span>
+                                <span class="text-[10px] bg-black text-white border-2 border-white px-2 py-0.5 uppercase font-extrabold">Obsidian</span>
+                                <span class="text-[10px] bg-black text-white border-2 border-white px-2 py-0.5 uppercase font-extrabold">Python</span>
+                                <span class="text-[10px] bg-black text-white border-2 border-white px-2 py-0.5 uppercase font-extrabold">Markdown</span>
+                                <span class="text-[10px] bg-black text-white border-2 border-white px-2 py-0.5 uppercase font-extrabold">Mermaid</span>
+                                <span class="text-[10px] bg-black text-white border-2 border-white px-2 py-0.5 uppercase font-extrabold">RAG</span>
+                                <span class="text-[10px] bg-black text-white border-2 border-white px-2 py-0.5 uppercase font-extrabold">Vector DB</span>
+                                <span class="text-[10px] bg-black text-white border-2 border-white px-2 py-0.5 uppercase font-extrabold">Local AI</span>
+                            </div>
+                        </a>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="relative">
+                        <div
+                            class="absolute -left-[32px] md:-left-[44px] top-6 w-5 h-5 md:w-6 md:h-6 bg-accent border-[3px] border-black z-10 transition-transform hover:scale-125">
+                        </div>
                         <a href="https://ktjagannathan0.github.io/Constution-Website/" target="_blank"
                             rel="noopener noreferrer"
                             class="block bg-white border-[3px] border-black p-5 md:p-6 neo-brutal hover:bg-black hover:text-white transition-colors group cursor-pointer relative overflow-hidden">
@@ -329,7 +434,7 @@
                         </a>
                     </article>
 
-                    <!-- Project 2 -->
+                    <!-- Project 3 -->
                     <article class="relative">
                         <div
                             class="absolute -left-[32px] md:-left-[44px] top-6 w-5 h-5 md:w-6 md:h-6 bg-accent border-[3px] border-black z-10 transition-transform hover:scale-125">
@@ -388,7 +493,7 @@
                         </a>
                     </article>
 
-                    <!-- Project 3 -->
+                    <!-- Project 4 -->
                     <article class="relative">
                         <div
                             class="absolute -left-[32px] md:-left-[44px] top-6 w-5 h-5 md:w-6 md:h-6 bg-accent border-[3px] border-black z-10 transition-transform hover:scale-125">
@@ -458,7 +563,7 @@
                         </a>
                     </article>
 
-                    <!-- Project 4 -->
+                    <!-- Project 5 -->
                     <article class="relative">
                         <div
                             class="absolute -left-[32px] md:-left-[44px] top-6 w-5 h-5 md:w-6 md:h-6 bg-accent border-[3px] border-black z-10 transition-transform hover:scale-125">
@@ -576,7 +681,7 @@
                     <div class="flex items-center gap-2 mb-6">
                         <div class="h-4 w-4 bg-white border-[2px] border-accent"></div>
                         <h3 class="text-xl md:text-2xl font-black uppercase tracking-tighter font-display">
-                            Frameworks & Libraries</h3>
+                            Frameworks, Libraries & AI Models</h3>
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-4">
                         <div
@@ -587,6 +692,41 @@
                             </div>
                             <span
                                 class="text-[10px] border-2 border-black bg-white px-2 py-0.5 font-bold">AI/AGENTS</span>
+                        </div>
+                        <div
+                            class="bg-accent text-black border-[3px] border-black p-4 flex items-center justify-between shadow-[2px_2px_0_0_#fff]">
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-2xl">groups</span>
+                                <span class="font-black font-display text-lg">CrewAI</span>
+                            </div>
+                            <span
+                                class="text-[10px] border-2 border-black bg-white px-2 py-0.5 font-bold">MULTI-AGENT</span>
+                        </div>
+                        <div
+                            class="bg-accent text-black border-[3px] border-black p-4 flex items-center justify-between shadow-[2px_2px_0_0_#fff]">
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-2xl">schema</span>
+                                <span class="font-black font-display text-lg">Multi-Agent Systems</span>
+                            </div>
+                            <span
+                                class="text-[10px] border-2 border-black bg-white px-2 py-0.5 font-bold">AGENTS</span>
+                        </div>
+                        <div
+                            class="bg-accent text-black border-[3px] border-black p-4 flex items-center justify-between shadow-[2px_2px_0_0_#fff]">
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-2xl">terminal</span>
+                                <span class="font-black font-display text-lg">Ollama (Local LLMs)</span>
+                            </div>
+                            <span
+                                class="text-[10px] border-2 border-black bg-white px-2 py-0.5 font-bold">LOCAL AI</span>
+                        </div>
+                        <div
+                            class="bg-white text-black border-[3px] border-black p-4 flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-2xl">manage_search</span>
+                                <span class="font-bold font-display text-lg">RAG & Vector Search</span>
+                            </div>
+                            <span class="text-[10px] border-2 border-black px-2 py-0.5 font-bold">SEMANTIC AI</span>
                         </div>
                         <div
                             class="bg-white text-black border-[3px] border-black p-4 flex items-center justify-between">
@@ -649,6 +789,9 @@
                             class="px-4 py-2 bg-accent border-[3px] border-black text-black font-black text-sm italic shadow-[2px_2px_0_0_#000]">n8n</span>
                         <span
                             class="px-4 py-2 bg-black border-[3px] border-black text-accent font-black text-sm italic shadow-[2px_2px_0_0_#000]">Zapier</span>
+                        <span
+                            class="px-4 py-2 bg-black border-[3px] border-black text-accent font-black text-sm shadow-[2px_2px_0_0_#000]">Qdrant (Vector DB)</span>
+                        <span class="px-4 py-2 bg-white border-[2px] border-black font-bold text-sm">Obsidian</span>
                         <span class="px-4 py-2 bg-white border-[2px] border-black font-bold text-sm">AWS</span>
                         <span class="px-4 py-2 bg-white border-[2px] border-black font-bold text-sm">Git/GitHub</span>
                         <span class="px-4 py-2 bg-white border-[2px] border-black font-bold text-sm">MongoDB</span>
